@@ -20,6 +20,7 @@ wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc -O /tmp/ros.
 sudo apt-key add /tmp/ros.asc
 
 添加源：
+
 sudo sh -c 'echo "deb [arch=$(dpkg --print-architecture)] http://packages.ros.org/ros2/ubuntu $(lsb_release -cs) main" > /etc/apt/sources.list.d/ros2.list'
 ## 方法 B：完整步骤重新安装
 1. 清理旧文件：
