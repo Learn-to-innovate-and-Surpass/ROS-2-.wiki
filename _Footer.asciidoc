@@ -1,0 +1,3 @@
+export https_proxy=http://your-proxy:port
+
+export http_proxy=http://your-proxy:port
